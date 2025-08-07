@@ -1,0 +1,187 @@
+/* Header Styles */
+.navbar-custom {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border-bottom: 1px solid #e9ecef;
+  padding: 0.75rem 0;
+}
+
+.brand-logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none !important;
+}
+
+.brand-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff !important;
+  line-height: 1;
+}
+
+.brand-tagline {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.nav-link-custom {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 500;
+  padding: 0.5rem 1rem !important;
+  border-radius: 0.25rem;
+  transition: all 0.3s ease;
+}
+
+.nav-link-custom:hover {
+  color: #fff !important;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-link-icon {
+  color: rgba(255, 255, 255, 0.9) !important;
+  padding: 0.5rem !important;
+  border-radius: 0.25rem;
+  transition: all 0.3s ease;
+}
+
+.nav-link-icon:hover {
+  color: #fff !important;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.user-dropdown .dropdown-toggle {
+  color: rgba(255, 255, 255, 0.9) !important;
+  border: none;
+  background: none !important;
+}
+
+.user-dropdown .dropdown-toggle:after {
+  margin-left: 0.5rem;
+}
+
+.user-dropdown .dropdown-menu {
+  border: none;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0;
+}
+
+.user-dropdown .dropdown-item {
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  color: #495057;
+  transition: all 0.3s ease;
+}
+
+.user-dropdown .dropdown-item:hover {
+  background-color: #f8f9fa;
+  color: #495057;
+}
+
+/* Notifications Dropdown */
+.notifications-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 15px;
+  width: 320px;
+  background: white;
+  border: 1px solid #e9ecef;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  z-index: 1050;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.notifications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #e9ecef;
+  background-color: #f8f9fa;
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.notifications-header h6 {
+  margin: 0;
+  font-weight: 600;
+  color: #495057;
+}
+
+.notifications-body {
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.notification-item {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #f8f9fa;
+  transition: background-color 0.3s ease;
+}
+
+.notification-item:hover {
+  background-color: #f8f9fa;
+}
+
+.notification-item.unread {
+  background-color: #e3f2fd;
+  border-left: 3px solid #2196f3;
+}
+
+.notification-title {
+  font-weight: 600;
+  color: #495057;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.notification-message {
+  font-size: 0.875rem;
+  color: #6c757d;
+  margin: 0.25rem 0;
+  line-height: 1.4;
+}
+
+.notifications-footer {
+  padding: 0.5rem 1rem;
+  background-color: #f8f9fa;
+  border-radius: 0 0 0.5rem 0.5rem;
+  text-align: center;
+}
+
+.no-notifications {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 991.98px) {
+  .navbar-custom {
+    padding: 0.5rem 0;
+  }
+  
+  .brand-text {
+    font-size: 1.25rem;
+  }
+  
+  .nav-link-custom {
+    padding: 0.25rem 0.5rem !important;
+  }
+  
+  .notifications-dropdown {
+    width: 280px;
+    right: 10px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .notifications-dropdown {
+    width: calc(100vw - 20px);
+    right: 10px;
+    left: 10px;
+  }
+}
