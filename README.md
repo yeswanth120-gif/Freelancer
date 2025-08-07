@@ -1,279 +1,212 @@
-# SB Works - Freelancing Platform
+# Freelancer Platform
 
-## 🌟 FreelanceFinder: Discovering Opportunities, Unlocking Potential
+A full-stack freelancing platform built with React.js frontend and Node.js backend, similar to Upwork or Freelancer.com.
 
-Welcome to SB Works, a revolutionary freelancing platform that transforms the way clients connect with skilled freelancers. Our intuitive interface provides clients with the opportunity to post diverse projects, ranging from creative endeavours to technical tasks, while freelancers can seamlessly bid on these projects based on their expertise and capabilities.
-
-## ✨ Features
+## Features
 
 ### For Clients
-- Post diverse projects with detailed descriptions
-- Review freelancer profiles and portfolios
-- Communicate with freelancers through integrated chat
-- Track project progress and manage collaborations
-- Rate and review completed work
+- Post projects with detailed requirements
+- Browse and hire freelancers
+- Manage project applications
+- Real-time messaging with freelancers
+- Project management dashboard
 
 ### For Freelancers
-- Browse and filter available projects
-- Submit competitive proposals with custom bids
-- Showcase skills and build portfolio
-- Real-time communication with clients
-- Secure project submission system
+- Browse available projects
+- Submit project proposals
+- Manage applications and projects
+- Profile management with portfolio
+- Real-time messaging with clients
 
 ### For Admins
-- Monitor platform integrity and security
-- Manage user accounts and disputes
-- Oversee project transactions
-- Maintain platform policies and guidelines
+- User management
+- Project oversight
+- Platform analytics
+- Content moderation
 
-## 🛠 Technical Architecture
+## Tech Stack
 
-### Frontend (Client)
-- **React.js** - Modern JavaScript library for building user interfaces
-- **Bootstrap & Material UI** - Responsive design and UI components
-- **Axios** - HTTP client for API communication
-- **Socket.io-client** - Real-time communication
+### Frontend
+- **React.js** - UI framework
 - **React Router** - Client-side routing
+- **React Bootstrap** - UI components
+- **Axios** - HTTP client
+- **React Icons** - Icon library
 
-### Backend (Server)
-- **Express.js** - Web application framework for Node.js
-- **Node.js** - JavaScript runtime environment
-- **MongoDB** - NoSQL database for data storage
-- **Mongoose** - MongoDB object modeling
-- **Socket.io** - Real-time bidirectional communication
-- **JWT** - JSON Web Tokens for authentication
+### Backend
+- **Node.js** - Runtime environment
+- **Express.js** - Web framework
+- **MongoDB** - Database
+- **Mongoose** - ODM for MongoDB
+- **JWT** - Authentication
 - **Bcrypt** - Password hashing
+- **Multer** - File uploads
 
-## 📋 Prerequisites
-
-Before setting up the project, ensure you have the following installed:
-
-1. **Node.js and npm** (v14.x or higher)
-   - Download: https://nodejs.org/en/download/
-   - Installation guide: https://nodejs.org/en/download/package-manager/
-
-2. **MongoDB** (v4.x or higher)
-   - Download: https://www.mongodb.com/try/download/community
-   - Installation guide: https://docs.mongodb.com/manual/installation/
-
-3. **Git** (for version control)
-   - Download: https://git-scm.com/downloads
-
-4. **Code Editor** (recommended: Visual Studio Code)
-   - Download: https://code.visualstudio.com/download
-
-## 🚀 Installation & Setup
-
-### 1. Clone or Download the Project
-```bash
-# If using Git
-git clone <repository-url>
-cd freelancer-app-MERN
-
-# Or download and extract the project folder
-```
-
-### 2. Install Dependencies
-
-#### Client Dependencies
-```bash
-cd client
-npm install
-```
-
-#### Server Dependencies
-```bash
-cd ../server
-npm install
-```
-
-### 3. Environment Configuration
-
-Create a `.env` file in the server directory with the following variables:
-
-```env
-NODE_ENV=development
-PORT=5000
-MONGODB_URI=mongodb://localhost:27017/sbworks
-JWT_SECRET=your_jwt_secret_key_here_make_it_strong_and_secure
-JWT_EXPIRE=30d
-
-# Email configuration (optional)
-EMAIL_HOST=smtp.gmail.com
-EMAIL_PORT=587
-EMAIL_USER=your_email@gmail.com
-EMAIL_PASS=your_app_password
-```
-
-### 4. Start MongoDB
-
-Ensure MongoDB is running on your system:
-```bash
-# Windows
-mongod
-
-# macOS/Linux
-sudo systemctl start mongod
-```
-
-### 5. Start the Application
-
-#### Start the Server (Backend)
-```bash
-cd server
-npm run dev
-# or
-npm start
-```
-
-#### Start the Client (Frontend)
-```bash
-cd client
-npm start
-```
-
-The application will be accessible at:
-- **Frontend**: http://localhost:3000
-- **Backend API**: http://localhost:5000
-
-## 📁 Project Structure
+## Project Structure
 
 ```
-freelancer-app-MERN/
-├── client/                 # React.js frontend
-│   ├── public/            # Static files
+freelancer-platform/
+├── client/                 # React frontend
 │   ├── src/
-│   │   ├── components/    # Reusable UI components
-│   │   ├── pages/         # Application pages
-│   │   ├── context/       # React Context for state management
-│   │   ├── styles/        # CSS and styling files
-│   │   └── images/        # Image assets
-│   └── package.json       # Client dependencies
-├── server/                # Express.js backend
-│   ├── models/           # MongoDB/Mongoose models
-│   ├── routes/           # API route handlers
+│   │   ├── components/     # Reusable components
+│   │   ├── pages/         # Page components
+│   │   ├── context/       # React context for state management
+│   │   ├── utils/         # Utility functions and API calls
+│   │   └── styles/        # CSS styles
+│   └── package.json
+├── server/                # Node.js backend
+│   ├── routes/           # API routes
+│   ├── models/           # Database models
 │   ├── middleware/       # Custom middleware
-│   ├── controllers/      # Business logic controllers
-│   └── package.json      # Server dependencies
-└── README.md             # This file
+│   ├── config/           # Configuration files
+│   └── package.json
+└── README.md
 ```
 
-## 🔧 Available Scripts
+## Getting Started
 
-### Client Scripts
-- `npm start` - Start development server
-- `npm run build` - Build for production
-- `npm test` - Run tests
-- `npm run eject` - Eject from Create React App
+### Prerequisites
+- Node.js (v14 or higher)
+- MongoDB (local installation or MongoDB Atlas)
+- npm or yarn
 
-### Server Scripts
-- `npm start` - Start production server
-- `npm run dev` - Start development server with nodemon
-- `npm test` - Run tests
+### Installation
 
-## 🌐 API Endpoints
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd freelancer-platform
+   ```
+
+2. **Install dependencies**
+   
+   **Option 1: Use the install script (Windows)**
+   ```bash
+   ./install.bat
+   ```
+   
+   **Option 2: Manual installation**
+   ```bash
+   # Install backend dependencies
+   cd server
+   npm install
+   
+   # Install frontend dependencies
+   cd ../client
+   npm install
+   ```
+
+3. **Environment Setup**
+   
+   Create a `.env` file in the `server` directory:
+   ```env
+   PORT=5000
+   MONGODB_URI=mongodb://localhost:27017/freelancer-platform
+   JWT_SECRET=your-super-secret-jwt-key
+   NODE_ENV=development
+   ```
+
+4. **Database Setup**
+   
+   Make sure MongoDB is running, then seed the database:
+   ```bash
+   cd server
+   npm run seed
+   ```
+
+### Running the Application
+
+**Option 1: Use the start script (Windows)**
+```bash
+./start-app.bat
+```
+
+**Option 2: Manual start**
+
+1. **Start the backend server**
+   ```bash
+   cd server
+   npm start
+   # Server runs on http://localhost:5000
+   ```
+
+2. **Start the frontend development server** (in a new terminal)
+   ```bash
+   cd client
+   npm start
+   # Client runs on http://localhost:3000
+   ```
+
+## API Endpoints
 
 ### Authentication
 - `POST /api/auth/register` - User registration
 - `POST /api/auth/login` - User login
-- `GET /api/auth/me` - Get current user
-
-### Users
-- `GET /api/users/freelancers` - Get all freelancers
-- `GET /api/users/profile/:id` - Get user profile
-- `PUT /api/users/profile` - Update user profile
+- `GET /api/auth/profile` - Get user profile
+- `PUT /api/auth/profile` - Update user profile
 
 ### Projects
 - `GET /api/projects` - Get all projects
 - `POST /api/projects` - Create new project
-- `GET /api/projects/:id` - Get single project
+- `GET /api/projects/:id` - Get project by ID
 - `PUT /api/projects/:id` - Update project
 - `DELETE /api/projects/:id` - Delete project
 
 ### Applications
+- `GET /api/applications` - Get applications
 - `POST /api/applications` - Submit application
-- `GET /api/applications/project/:projectId` - Get project applications
-- `PUT /api/applications/:id/accept` - Accept application
-- `PUT /api/applications/:id/reject` - Reject application
+- `PUT /api/applications/:id` - Update application status
 
-## 👥 User Roles & Responsibilities
+### Users
+- `GET /api/users` - Get users (admin only)
+- `GET /api/freelancer/search` - Search freelancers
+- `GET /api/freelancer/profile/:id` - Get freelancer profile
 
-### Freelancer Responsibilities
-- Submit high-quality work that meets client requirements
-- Communicate effectively with clients
-- Manage time to meet project deadlines
-- Maintain professionalism in all interactions
-- Ensure work accuracy and quality
+## User Roles
 
-### Client Responsibilities
-- Provide clear and comprehensive project descriptions
-- Respond promptly to freelancer inquiries
-- Fulfill payment obligations upon project completion
-- Provide constructive feedback and evaluations
+- **Client**: Can post projects, hire freelancers, manage projects
+- **Freelancer**: Can browse projects, submit proposals, manage applications
+- **Admin**: Full platform management capabilities
 
-### Admin Responsibilities
-- Monitor data integrity and platform security
-- Enforce platform policies and guidelines
-- Resolve conflicts and disputes impartially
-- Provide user support and guidance
-- Maintain and improve platform functionality
-
-## 🔒 Security Features
-
-- JWT-based authentication
-- Password hashing with bcrypt
-- Input validation and sanitization
-- CORS protection
-- Rate limiting (can be implemented)
-- Secure file upload handling
-
-## 🚀 Deployment
-
-### Environment Variables for Production
-Ensure to set appropriate environment variables for production:
-- Use a strong JWT secret
-- Configure production MongoDB URI
-- Set up email service credentials
-- Configure file upload limits
-
-### Recommended Deployment Platforms
-- **Frontend**: Netlify, Vercel, or AWS S3
-- **Backend**: Heroku, AWS EC2, or DigitalOcean
-- **Database**: MongoDB Atlas (cloud)
-
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📄 License
+## License
 
-This project is licensed under the ISC License.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🆘 Support
+## Contact
 
-If you encounter any issues or have questions:
+For questions or support, please contact [your-email@example.com]
 
-1. Check the console for error messages
-2. Ensure all dependencies are installed correctly
-3. Verify MongoDB is running
-4. Check that environment variables are set correctly
-5. Review the API documentation for correct endpoint usage
+## Deployment
 
-## 🔮 Future Enhancements
+### Frontend (Netlify/Vercel)
+1. Build the React app: `cd client && npm run build`
+2. Deploy the `build` folder to your hosting service
 
-- Real-time notifications
-- Advanced search and filtering
-- Payment gateway integration
-- Mobile application
-- Advanced analytics dashboard
-- Multi-language support
-- File sharing and version control
-- Video conferencing integration
+### Backend (Heroku/Railway/DigitalOcean)
+1. Set environment variables
+2. Deploy the `server` directory
+3. Ensure MongoDB connection is configured
 
----
+## Known Issues
 
-**Happy Freelancing with SB Works! 🎉**
+- Backend server needs to be running for full functionality
+- Some API endpoints may return mock data during development
+- File upload feature requires additional configuration
+
+## Future Enhancements
+
+- [ ] Payment integration (Stripe/PayPal)
+- [ ] Real-time notifications
+- [ ] Advanced search and filtering
+- [ ] Video calling integration
+- [ ] Mobile app development
+- [ ] Email notifications
+- [ ] Advanced analytics dashboard
